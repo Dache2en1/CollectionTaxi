@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Ma collection Taxi</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self' https://api.github.com blob:; img-src 'self' blob: data:; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<meta name="description" content="Ma collection d’objets autour des films Taxi, et ceux que je cherche encore.">
+<meta name="theme-color" content="#14161a">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<meta name="apple-mobile-web-app-title" content="Taxi">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="images/icone-192.png">
+<link rel="apple-touch-icon" href="images/icone-180.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <div class="brand">
+      <h1><span class="roof">Taxi</span><span class="mine">Ma collection</span></h1>
+      <button class="ic" id="b-share" aria-label="Partager la collection"><svg viewBox="0 0 24 24"><path d="M12 15V3m0 0L8 7m4-4 4 4M5 12v8h14v-8"/></svg></button>
+      <button class="ic" id="b-menu" aria-label="Menu"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    </div>
+    <div class="meter" id="meter"></div>
+  </div>
+  <div class="checker"></div>
+</header>
+<main class="wrap">
+  <div class="tabs" role="tablist">
+    <button role="tab" id="t-owned" data-tab="owned">Ma collection</button>
+    <button role="tab" id="t-wish" data-tab="wish">À acquérir</button>
+  </div>
+  <p class="sum" id="sum"></p>
+  <div class="chips" id="films" role="group" aria-label="Filtrer par film"></div>
+  <div class="bar">
+    <input id="q" type="search" placeholder="Rechercher un objet" aria-label="Rechercher un objet">
+    <select id="ft" aria-label="Type d’objet"></select>
+    <select id="so" aria-label="Trier">
+      <option value="film">Par film</option><option value="name">Par nom</option><option value="vd">Cote décroissante</option><option value="va">Cote croissante</option><option value="photo">Avec photo d’abord</option>
+    </select>
+  </div>
+  <div id="list" aria-live="polite"><p class="empty">Chargement de la collection…</p></div>
+</main>
+<button class="fab" id="b-add" hidden>+ Ajouter un objet</button>
+<div class="toast" id="toast" role="status" popover="manual"></div>
+<dialog id="sheet" class="sheet"></dialog>
+<dialog id="menu" class="sheet small"></dialog>
+<dialog id="viewer" class="viewer"></dialog>
+<noscript><p class="empty">Active JavaScript pour afficher la collection.</p></noscript>
+<script src="app.js"></script>
+</body>
+</html>
