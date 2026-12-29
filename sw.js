@@ -1,6 +1,6 @@
 // Garde l'application et les photos déjà vues disponibles hors connexion.
 const APP = "taxi-app-1", PHOTOS = "taxi-photos-1";
-const BASE = ["./", "style.css", "app.js", "manifest.webmanifest", "images/anton.woff", "images/icone-192.png", "donnees/collection.json"];
+const BASE = ["./", "style.css", "app.js", "manifest.webmanifest", "images/anton.woff", "images/fond.svg", "images/icone-192.png", "donnees/collection.json"];
 self.addEventListener("install", e => {
   e.waitUntil(caches.open(APP).then(c => c.addAll(BASE)).then(() => self.skipWaiting()));
 });

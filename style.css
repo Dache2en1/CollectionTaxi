@@ -12,13 +12,13 @@ button,input,select,textarea{font:inherit;color:inherit}
 button{cursor:pointer}
 :focus-visible{outline:3px solid #3b82f6;outline-offset:2px}
 
-.top{background:#14161a;color:#f4f5f6;padding-top:calc(12px + env(safe-area-inset-top))}
+.top{background:#3b2450 url(images/fond.svg) center bottom/cover no-repeat;color:#f4f5f6;padding-top:calc(12px + env(safe-area-inset-top))}
 .brand{display:flex;align-items:center;gap:4px}
 .brand h1{flex:1;display:flex;align-items:center;gap:12px;font-size:1rem;font-weight:600}
 .roof{display:block;height:58px;width:auto;flex:none;filter:drop-shadow(0 0 9px rgba(255,226,140,.5))}
 .ic{width:44px;height:44px;border:0;background:none;border-radius:10px;display:grid;place-items:center}
 .ic svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
-.meter{display:grid;grid-template-columns:auto 1fr auto;gap:1px;margin:14px 0 16px;background:#3a2019;border:2px solid #34373e;border-radius:10px;overflow:hidden}
+.meter{display:grid;grid-template-columns:auto 1fr auto;gap:1px;margin:14px 0 0;background:#3a2019;border:2px solid #34373e;border-radius:10px;overflow:hidden}
 .meter div{background:#190d09;padding:10px 12px 9px;min-width:84px}
 .meter svg{display:block;height:30px;max-width:100%;margin-left:auto}
 .meter .on{fill:#ff5b35}.meter .off{fill:#31170f}
@@ -110,3 +110,14 @@ ol.steps li{margin-bottom:10px}
 .steps a{color:inherit;font-weight:600;text-underline-offset:3px}
 @media (min-width:640px){.meter{grid-template-columns:1fr 1fr 1fr}}
 @media (max-width:359px){.roof{height:46px}.brand h1{gap:8px;font-size:.9rem}}
+/* Décor : coucher de soleil sur Marseille, puis la route sous la liste */
+body{background:linear-gradient(#25222a,#1a1a20 520px)}
+.top>.wrap{padding-bottom:128px}
+.brand h1,.brand .ic{text-shadow:0 1px 4px rgba(0,0,0,.6)}
+.sum,.empty{color:#d3cfd6}.sum b,.gh{color:#fff}
+.sheet .empty{color:var(--mu)}
+.chips [aria-pressed=true]{background:var(--ye);border-color:var(--ye);color:#14161a}
+.tabs button,.chips button,.bar input,.bar select,.it{border-color:transparent}
+@media (prefers-color-scheme:dark){.tabs button,.chips button,.bar input,.bar select,.it{border-color:#3a3d47}}
+.tabs [aria-selected=true]{border-color:var(--ye)}
+@media (min-width:900px){.top>.wrap{padding-bottom:170px}}
