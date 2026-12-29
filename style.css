@@ -15,7 +15,7 @@ button{cursor:pointer}
 .top{background:#14161a;color:#f4f5f6;padding-top:calc(12px + env(safe-area-inset-top))}
 .brand{display:flex;align-items:center;gap:4px}
 .brand h1{flex:1;display:flex;align-items:center;gap:12px;font-size:1rem;font-weight:600}
-.roof{display:block;height:72px;width:auto;flex:none;filter:drop-shadow(0 0 9px rgba(255,226,140,.5))}
+.roof{display:block;height:58px;width:auto;flex:none;filter:drop-shadow(0 0 9px rgba(255,226,140,.5))}
 .ic{width:44px;height:44px;border:0;background:none;border-radius:10px;display:grid;place-items:center}
 .ic svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 .meter{display:grid;grid-template-columns:auto 1fr auto;gap:1px;margin:14px 0 16px;background:#3a2019;border:2px solid #34373e;border-radius:10px;overflow:hidden}
@@ -109,4 +109,4 @@ ol.steps li{margin-bottom:10px}
 #lbuy{font-weight:400}
 .steps a{color:inherit;font-weight:600;text-underline-offset:3px}
 @media (min-width:640px){.meter{grid-template-columns:1fr 1fr 1fr}}
-@media (max-width:359px){.roof{height:58px}.brand h1{gap:8px;font-size:.9rem}}
+@media (max-width:359px){.roof{height:46px}.brand h1{gap:8px;font-size:.9rem}}
