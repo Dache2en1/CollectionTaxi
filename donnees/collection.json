@@ -40,9 +40,9 @@
   },
   {
    "buy": 15,
-   "edition": "France – ARP Sélection, zone ALL",
+   "edition": "Édition 15ème anniversaire",
    "etat": "Très bon",
-   "film": "Taxi 2",
+   "film": "Taxi",
    "max": null,
    "name": "Blu-ray « Édition Collector 15 ans »",
    "notes": "À vérifier : la fiche (dvdcompare) indique 89 min, ce qui correspond probablement à Taxi 2. Prix non relevé.\nCote estimée : environ 3 à 9 € d’occasion en magasin (Cash Express), 6,50 à 17 € neuf selon les vendeurs.",
@@ -57,7 +57,8 @@
     "photos/cat-br-taxi2-fr15-1.jpg",
     "photos/cat-br-taxi2-fr15-2.jpg"
    ],
-   "thumb": "vignettes/cat-br-taxi2-fr15-1.jpg"
+   "thumb": "vignettes/cat-br-taxi2-fr15-1.jpg",
+   "gift": false
   },
   {
    "edition": "Royaume-Uni – Second Sight, zone B",
