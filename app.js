@@ -1,7 +1,7 @@
 "use strict";
 /* Ma collection Taxi : lecture publique, modification réservée à qui possède la clé d'accès GitHub du dépôt. */
 
-const TYPES = ["DVD", "Blu-ray", "K7 vidéo", "Cassette audio", "Vinyle", "CD", "Jeu vidéo", "Poster", "Goodies", "Livre", "Autre"];
+const TYPES = ["DVD", "Blu-ray", "K7 vidéo", "Cassette audio", "Vinyle", "CD", "Jeu vidéo", "Poster", "Miniature", "Goodies", "Livre", "Autre"];
 const FILMS = ["Taxi", "Taxi 2", "Taxi 3", "Taxi 4", "Taxi 5", "Autre / général"];
 const ETATS = ["Neuf sous blister", "Très bon", "Bon", "Usé", "Incomplet"];
 const PRIOS = ["Haute", "Moyenne", "Basse"];
@@ -145,6 +145,7 @@ const TAPE = '<rect x="2.5" y="5.5" width="19" height="13" rx="1.5"/><circle cx=
 const ICON = {
   "DVD": DISC, "Blu-ray": DISC, "CD": DISC, "Vinyle": DISC + '<circle cx="12" cy="12" r="6"/>', "K7 vidéo": TAPE, "Cassette audio": TAPE,
   "Jeu vidéo": '<path d="M7 7h10a5 5 0 0 1 5 5.500c0 5-3.500 5.500-5 2.500l-.5-1h-9l-.5 1c-1.500 3-5 2.500-5-2.500A5 5 0 0 1 7 7zM8 9.500v3M6.500 11h3M16 11h.01"/>',
+  "Miniature": '<path d="M2.500 16.500v-3.200l3-1.300 2.800-4h7l3.400 4 3 1v3.500h-2.200M15.500 16.500h-7M4.500 16.500h-2M6 12h12.500M11.500 8v4"/><circle cx="6.500" cy="16.500" r="2"/><circle cx="17.500" cy="16.500" r="2"/>',
   "Poster": '<path d="M5 3h14v18H5zM8 16l3-4 2 2 2-3 1 2"/>', "Livre": '<path d="M5 4h12a2 2 0 0 1 2 2v14H7a2 2 0 0 1-2-2zM5 18a2 2 0 0 1 2-2h12"/>'
 };
 const BOX = '<path d="M12 3l8 4.200v9.600L12 21l-8-4.200V7.200zM4 7.200l8 4.300 8-4.300M12 11.500V21"/>';
